@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Blog Basis Data - Instalasi MySQL & ERD</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef4ff;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1e90ff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            background-color: white;
+            margin: 30px auto;
+            padding: 25px;
+            width: 90%;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #1e90ff;
+        }
+        iframe {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        footer {
+            text-align: center;
+            background-color: #1e90ff;
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tugas Blog Basis Data</h1>
+    <p>Instalasi MySQL & Penjelasan ERD</p>
+</header>
+
+<section>
+    <h2>Post 1: Tatacara Instalasi DBMS (MySQL)</h2>
+    <p>Pada postingan ini dijelaskan langkah-langkah untuk melakukan instalasi MySQL sebagai salah satu contoh DBMS (Database Management System).</p>
+    
+    <h3>Langkah-langkah Instalasi:</h3>
+    <ul>
+        <li>Unduh installer MySQL dari situs resmi <a href="https://dev.mysql.com/downloads/" target="_blank">MySQL</a>.</li>
+        <li>Jalankan installer dan pilih tipe instalasi (Developer Default).</li>
+        <li>Lanjutkan instalasi dengan pengaturan default hingga selesai.</li>
+        <li>Setelah instalasi selesai, buka MySQL Command Line Client untuk melakukan uji koneksi.</li>
+    </ul>
+
+    <h3>Video Tutorial Instalasi MySQL:</h3>
+    <iframe src="https://www.youtube.com/embed/3Sgid8JugLM?si=8rT9d2Pr9Lm36pPJ" 
+            title="Tutorial Instalasi MySQL" 
+            frameborder="0" 
+            allowfullscreen>
+    </iframe>
+
+    <p>Atau tonton langsung di YouTube: 
+        <a href="https://youtu.be/3Sgid8JugLM?si=8rT9d2Pr9Lm36pPJ" target="_blank">
+            Klik di sini
+        </a>
+    </p>
+</section>
+
+<section>
+    <h2>Post 2: Apa Itu Atribut, Entitas, dan Relasi dalam ERD</h2>
+    <p><b>ERD (Entity Relationship Diagram)</b> merupakan model yang digunakan untuk menggambarkan hubungan antar data dalam sistem basis data.</p>
+    
+    <h3>1. Entitas</h3>
+    <p>Entitas adalah objek nyata yang dapat dibedakan dari yang lain. Contohnya: <i>Mahasiswa</i>, <i>Dosen</i>, <i>Mata Kuliah</i>.</p>
+
+    <h3>2. Atribut</h3>
+    <p>Atribut adalah karakteristik dari entitas. Contohnya: entitas <i>Mahasiswa</i> memiliki atribut seperti <i>NIM</i>, <i>Nama</i>, dan <i>Alamat</i>.</p>
+
+    <h3>3. Relasi</h3>
+    <p>Relasi adalah hubungan antar entitas. Misalnya, entitas <i>Mahasiswa</i> memiliki relasi dengan entitas <i>Mata Kuliah</i> melalui entitas <i>KRS</i>.</p>
+
+    <h3>Contoh Hubungan dalam ERD:</h3>
+    <ul>
+        <li>Mahasiswa — mengambil — Mata Kuliah</li>
+        <li>Dosen — mengajar — Mata Kuliah</li>
+        <li>Jurusan — memiliki — Mahasiswa</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 | Tugas Blog Basis Data - Delia Rahmasari</p>
+</footer>
+
+</body>
+</html>
